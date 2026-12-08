@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Divya Prakash!
+# 👋 Hey, I'm Divy Dwivedi!
 
 ### 🚀 Aspiring Software Engineer | Java & DSA | Full-Stack Development
 
